@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "gopls": {
+      "command": "gopls",
+      "args": ["mcp"],
+      "description": "Go language server: diagnostics, symbols, references, rename, package API."
+    },
+    "pkg-go-dev": {
+      "command": "godig",
+      "args": ["mcp"],
+      "description": "pkg.go.dev: package docs, symbols, versions, importers, known vulnerabilities."
+    },
+    "golangci-lint": {
+      "command": "golangci-lint-mcp",
+      "description": "golangci-lint guide and structured parsing of lint output."
+    },
+    "postgres": {
+      "command": "pgedge-pg-mcp-svr",
+      "args": ["-db-sslmode", "disable"],
+      "env": {
+        "PGHOST": "${PGHOST}",
+        "PGPORT": "${PGPORT}",
+        "PGDATABASE": "${PGDATABASE}",
+        "PGUSER": "${PGUSER}",
+        "PGPASSWORD": "${PGPASSWORD}"
+      },
+      "enabled": false,
+      "description": "Read-only Postgres inspection (schema, EXPLAIN, queries). Enable after exporting PG* variables."
+    }
+  }
+}
