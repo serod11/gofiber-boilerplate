@@ -165,7 +165,12 @@ Skills installed under `~/.agents/skills` (from `samber/cc-skills-golang`): `gol
 `golang-grpc`, `golang-gopls`, `golang-pkg-go-dev`, `golang-testing`, `golang-error-handling`,
 `golang-security`, `golang-performance`, `golang-observability`, `golang-concurrency`,
 `golang-context`, `golang-code-style`, `golang-lint`, `golang-modernize`, `golang-project-layout`.
+GORM: `gorm-development` (official `go-gorm/gorm-skills`).
 Postgres best practices: `supabase/agent-skills@supabase-postgres-best-practices`.
+
+Precedence for this stack: `gorm-development` for GORM code, `golang-database` for raw SQL/pgx
+choices (it argues against ORMs, which does not apply to an existing GORM codebase),
+`supabase-postgres-best-practices` for schema, SQL and migrations.
 
 MCP servers registered in `~/.pi/agent/mcp.json`:
 
